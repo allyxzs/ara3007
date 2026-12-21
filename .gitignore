@@ -1,0 +1,12 @@
+# ARA 3007 — Imaginary Cartographer · Dragons (local-first static agent)
+node_modules/
+.npm/
+*.local.json
+exports/
+maps-local/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+tmp/
